@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  instagram-youtube-bot:
+    build: .
+    container_name: instagram-youtube-bot
+    environment:
+      - INSTAGRAM_USERNAME=${INSTAGRAM_USERNAME}
+      - YOUTUBE_CREDENTIALS=/app/credentials/client_secret.json
+    volumes:
+      - ./credentials:/app/credentials
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: always
+    networks:
+      - bot-network
+
+networks:
+  bot-network:
+    driver: bridge

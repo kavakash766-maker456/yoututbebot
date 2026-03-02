@@ -1,0 +1,41 @@
+# Credentials & Tokens
+client_secret.json
+token.pickle
+.env
+
+# Generated Files
+uploaded_videos.json
+bot.log
+*.pyc
+__pycache__/
+
+# Downloaded Videos
+instagram_videos/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.python-version
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/

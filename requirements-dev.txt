@@ -1,0 +1,9 @@
+# For development and testing
+pytest==7.4.0
+pytest-cov==4.1.0
+black==23.12.0
+flake8==6.1.0
+mypy==1.8.0
+
+# Existing requirements
+-r requirements.txt
